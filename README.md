@@ -2,22 +2,27 @@
 
 ## About this repository
 
-This project was built in about one hour with an agentic AI workflow. An AI coding agent
-(OpenAI Codex) wrote the code, and an AI assistant (Anthropic Claude) proposed the analysis
-plan and reviewed each step.
+I led this study, from defining the clinical research question and designing the study
+to selecting variables, setting exclusion criteria, and verifying the statistical results.
+I used AI-assisted coding workflows to accelerate R script implementation, debugging,
+and Quarto report generation. Anthropic Claude helped draft and review the analysis
+plan, and OpenAI Codex implemented and tested the code.
 
-My role as project lead:
-- Selected the research question, aligned with my interest in neuroscience.
-- Reviewed and approved every analytic plan before any code was written.
-- Questioned data choices (e.g., whether newer NHANES cycles with cognitive data were available).
-- Requested revisions after reviewing the report (effect units, sample description, p-value format).
-- Verified the final results and published the repository.
+### My role as project lead
+
+- Defined the clinical research question on depressive symptoms and cognitive performance in older adults.
+- Designed the cross-sectional study, selected the variables, and set the exclusion criteria.
+- Evaluated which NHANES cycles had suitable cognitive data and approved the statistical analysis plan before implementation.
+- Independently verified all statistical outputs and reviewed how the report presented effect estimates, sample sizes, and p-values.
+- Published the repository after completing the review.
+
+> Code developed with AI assistance; study design and analytic decisions by the author.
 
 AGENTS.md contains the instructions the AI agent followed.
 
 ## Data and methods
 
-We linked the public NHANES 2011–2012 and 2013–2014 demographics, depression screener, and cognitive functioning files by `SEQN`. The survey design uses four-year examination weights, strata, and primary sampling units. Survey-weighted linear regressions relate each test score to continuous PHQ-9, adjusting for age, sex, education, and race and ethnicity. Each model includes participants with an observed score for that test.
+We linked the public NHANES 2011–2012 and 2013–2014 demographics, depression screener, and cognitive functioning files by `SEQN`. The final analytic sample included 3,184 U.S. adults aged 60 and older. The survey design uses four-year examination weights, strata, and primary sampling units. Survey-weighted linear regressions relate each test score to continuous PHQ-9, adjusting for age, sex, education, and race and ethnicity. Each model includes participants from the analytic sample with an observed score for that test.
 
 ## Main finding
 
